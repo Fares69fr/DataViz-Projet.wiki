@@ -2,7 +2,7 @@
 
 **Document de cadrage — Master 2 Data Science, Université Lyon 1 (2026–2027)**  
 **Groupe :** Irfat Fejzullahu, Max MBEY, Fares Ferchiche  
-**Version :** 10 décembre 2026 — à relire collectivement avant publication.
+**Version :** 10 décembre 2026
 
 ## 1. Problématique
 
